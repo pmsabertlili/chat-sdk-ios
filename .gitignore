@@ -63,3 +63,5 @@ ChatSDKModules/
 !/ChatSDKFirebase/
 !/ChatSDKFirebaseAdapter/
 !/ChatSDKModules/
+config.bat
+node_modules
