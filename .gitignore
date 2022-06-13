@@ -69,3 +69,5 @@ ChatSDKModules/
 
 # ChatSDKPro/
 # ChatSDKPro.podspec
+config.bat
+node_modules
